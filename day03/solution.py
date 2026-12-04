@@ -1,3 +1,7 @@
+from pathlib import Path
+
+INPUT_PATH = Path(__file__).with_name("input.txt")
+    
 def count_squares(grid: list[str]) -> int:
     rows = len(grid)
     total = 0
@@ -20,9 +24,9 @@ def count_squares(grid: list[str]) -> int:
 
 
 def main() -> None:
-    with open("../inputs/input_3.txt") as f:
+    with INPUT_PATH.open() as f:
         grid = [line.strip() for line in f if line.strip()]
-    print(count_squares(grid))
+    print(f"result: {count_squares(grid)} (part 1)")
 
 
 if __name__ == "__main__":
