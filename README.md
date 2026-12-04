@@ -31,4 +31,4 @@ python day03/solution.py
 ### Note
 
 Puzzle inputs are excluded per the [Advent of Code FAQ](https://adventofcode.com/2026/about#faq_copying).
-The included inputs are example inputs. All solutions were tested against the full personal inputs.
+The included inputs are example inputs. All solutions were tested against the full personal inputs.d
