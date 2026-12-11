@@ -20,6 +20,8 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 02 | Dusty Shed | | |
 | 03 | Foggy Forest | ✅ | |
 | 04 | Perilous Pier | ✅ | ✅ |
+| 05 | Rhythmic Factory | ✅ | ✅ |
+| 06 | Obscured Airfield | ✅ | ✅ |
 
 
 ## Running Solutions
