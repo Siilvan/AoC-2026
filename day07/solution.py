@@ -1,6 +1,6 @@
 from pathlib import Path
 
-INPUT_PATH = Path(__file__).with_name("input_2.txt")
+INPUT_PATH = Path(__file__).with_name("input.txt")
 
 with INPUT_PATH.open() as f:
     INPUT = [line.strip() for line in f]

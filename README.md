@@ -22,6 +22,8 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 04 | Perilous Pier | ✅ | ✅ |
 | 05 | Rhythmic Factory | ✅ | ✅ |
 | 06 | Obscured Airfield | ✅ | ✅ |
+| 07 | Lava Flows | ✅ | |
+| 08 | Word Pass | ✅ | ✅ |
 
 
 ## Running Solutions
